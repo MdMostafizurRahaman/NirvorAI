@@ -1,0 +1,4 @@
+{"id":"a","group":"coco1","split":"smoke","image":"sample.png","question":"Is there a cat in the image?","label":1}
+{"id":"b","group":"coco1","split":"smoke","image":"sample.png","question":"Is there a dog in the image?","label":0}
+{"id":"c","group":"coco1","split":"smoke","image":"sample.png","question":"Is there a remote control in the image?","label":1}
+{"id":"d","group":"coco1","split":"smoke","image":"sample.png","question":"Is there a car in the image?","label":0}

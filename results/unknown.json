@@ -1,0 +1,1191 @@
+{
+  "summary": {
+    "solid": {
+      "n": 16,
+      "margin_pass": 0
+    },
+    "noise": {
+      "n": 24,
+      "margin_pass": 0
+    },
+    "gradient": {
+      "n": 24,
+      "margin_pass": 0
+    },
+    "no_person_annotation_proxy": {
+      "n": 65,
+      "margin_pass": 17
+    }
+  },
+  "records": {
+    "solid": [
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.21070638298988342,
+        "margin": 0.004657462239265442,
+        "n": 1,
+        "at": 0,
+        "ms": 51.005900008021854,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.2102344036102295,
+        "margin": 0.004883795976638794,
+        "n": 1,
+        "at": 0,
+        "ms": 29.383000000962056,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.209441140294075,
+        "margin": 0.0050440579652786255,
+        "n": 1,
+        "at": 0,
+        "ms": 30.816099999356084,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.18538640439510345,
+        "margin": 0.00022169947624206543,
+        "n": 1,
+        "at": 0,
+        "ms": 29.86149999196641,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.1699606478214264,
+        "margin": 0.0031383782625198364,
+        "n": 1,
+        "at": 0,
+        "ms": 29.880199988838285,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.16411752998828888,
+        "margin": 0.0034112781286239624,
+        "n": 1,
+        "at": 0,
+        "ms": 29.710000002523884,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.16473525762557983,
+        "margin": 0.0022380053997039795,
+        "n": 1,
+        "at": 0,
+        "ms": 29.057199993985705,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.16587106883525848,
+        "margin": 0.001087293028831482,
+        "n": 1,
+        "at": 0,
+        "ms": 29.38039999571629,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.16632571816444397,
+        "margin": 0.0010644197463989258,
+        "n": 1,
+        "at": 0,
+        "ms": 29.9935000075493,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.16586965322494507,
+        "margin": 0.000739753246307373,
+        "n": 1,
+        "at": 0,
+        "ms": 30.02050000941381,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.16350874304771423,
+        "margin": 0.0001166611909866333,
+        "n": 1,
+        "at": 0,
+        "ms": 29.63150000141468,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1578017771244049,
+        "margin": 0.0016116052865982056,
+        "n": 1,
+        "at": 0,
+        "ms": 29.526500002248213,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.15871107578277588,
+        "margin": 0.0037090331315994263,
+        "n": 1,
+        "at": 0,
+        "ms": 29.537500013248064,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.15898792445659637,
+        "margin": 0.0033126026391983032,
+        "n": 1,
+        "at": 0,
+        "ms": 29.49369999987539,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1612154096364975,
+        "margin": 0.0036155134439468384,
+        "n": 1,
+        "at": 0,
+        "ms": 29.196899995440617,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1606815755367279,
+        "margin": 0.0035851597785949707,
+        "n": 1,
+        "at": 0,
+        "ms": 29.57930001139175,
+        "margin_pass": false
+      }
+    ],
+    "noise": [
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16437968611717224,
+        "margin": 0.0005751550197601318,
+        "n": 1,
+        "at": 0,
+        "ms": 29.39360000891611,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1659061312675476,
+        "margin": 0.0021392852067947388,
+        "n": 1,
+        "at": 0,
+        "ms": 31.5847999881953,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16505570709705353,
+        "margin": 0.0014274418354034424,
+        "n": 1,
+        "at": 0,
+        "ms": 30.998700007330626,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16277718544006348,
+        "margin": 0.0018185079097747803,
+        "n": 1,
+        "at": 0,
+        "ms": 31.062099995324388,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1640034168958664,
+        "margin": 0.000700041651725769,
+        "n": 1,
+        "at": 0,
+        "ms": 30.708300007972866,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16536444425582886,
+        "margin": 0.0010630488395690918,
+        "n": 1,
+        "at": 0,
+        "ms": 31.01500000047963,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16582530736923218,
+        "margin": 0.0015059709548950195,
+        "n": 1,
+        "at": 0,
+        "ms": 31.27580000727903,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.16572409868240356,
+        "margin": 0.0004126429557800293,
+        "n": 1,
+        "at": 0,
+        "ms": 32.12500001245644,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1654597520828247,
+        "margin": 0.0018090605735778809,
+        "n": 1,
+        "at": 0,
+        "ms": 31.631499994546175,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1653122752904892,
+        "margin": 0.0008496493101119995,
+        "n": 1,
+        "at": 0,
+        "ms": 30.92089999699965,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16437822580337524,
+        "margin": 0.0016003698110580444,
+        "n": 1,
+        "at": 0,
+        "ms": 30.264400003943592,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16379962861537933,
+        "margin": 0.000776931643486023,
+        "n": 1,
+        "at": 0,
+        "ms": 44.33810000773519,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.167581245303154,
+        "margin": 0.002995103597640991,
+        "n": 1,
+        "at": 0,
+        "ms": 56.8457000044873,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16540533304214478,
+        "margin": 0.0011742860078811646,
+        "n": 1,
+        "at": 0,
+        "ms": 57.74809999275021,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16739103198051453,
+        "margin": 0.0020865797996520996,
+        "n": 1,
+        "at": 0,
+        "ms": 51.03440000675619,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16504032909870148,
+        "margin": 0.0016058683395385742,
+        "n": 1,
+        "at": 0,
+        "ms": 57.17420000291895,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1631869375705719,
+        "margin": 0.0011197179555892944,
+        "n": 1,
+        "at": 0,
+        "ms": 56.85510000330396,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.1666986346244812,
+        "margin": 0.0001892000436782837,
+        "n": 1,
+        "at": 0,
+        "ms": 41.304200000013225,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16415220499038696,
+        "margin": 0.0009281337261199951,
+        "n": 1,
+        "at": 0,
+        "ms": 46.86599998967722,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16825518012046814,
+        "margin": 0.0015528202056884766,
+        "n": 1,
+        "at": 0,
+        "ms": 49.73990000144113,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1636611968278885,
+        "margin": 0.002120465040206909,
+        "n": 1,
+        "at": 0,
+        "ms": 49.63069999939762,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.16750165820121765,
+        "margin": 0.0005625039339065552,
+        "n": 1,
+        "at": 0,
+        "ms": 51.136699999915436,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1653265506029129,
+        "margin": 0.000622287392616272,
+        "n": 1,
+        "at": 0,
+        "ms": 56.35970000002999,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.1676507294178009,
+        "margin": 0.0019507557153701782,
+        "n": 1,
+        "at": 0,
+        "ms": 54.9005000066245,
+        "margin_pass": false
+      }
+    ],
+    "gradient": [
+      {
+        "prediction": "archery",
+        "cosine": 0.14600135385990143,
+        "margin": 0.004453584551811218,
+        "n": 1,
+        "at": 0,
+        "ms": 30.159100002492778,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14464373886585236,
+        "margin": 0.0054178386926651,
+        "n": 1,
+        "at": 0,
+        "ms": 31.340400004410185,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14315366744995117,
+        "margin": 0.005522429943084717,
+        "n": 1,
+        "at": 0,
+        "ms": 30.933299989555962,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.1417594701051712,
+        "margin": 0.005427464842796326,
+        "n": 1,
+        "at": 0,
+        "ms": 31.118500002776273,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14042812585830688,
+        "margin": 0.006228610873222351,
+        "n": 1,
+        "at": 0,
+        "ms": 30.44860000954941,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.13338248431682587,
+        "margin": 0.0021619945764541626,
+        "n": 1,
+        "at": 0,
+        "ms": 30.55970001150854,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.13980603218078613,
+        "margin": 0.009349972009658813,
+        "n": 1,
+        "at": 0,
+        "ms": 30.639200005680323,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.13662809133529663,
+        "margin": 0.006644308567047119,
+        "n": 1,
+        "at": 0,
+        "ms": 32.38950000377372,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.13830560445785522,
+        "margin": 0.007114842534065247,
+        "n": 1,
+        "at": 0,
+        "ms": 30.763600007048808,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14012551307678223,
+        "margin": 0.008665338158607483,
+        "n": 1,
+        "at": 0,
+        "ms": 30.020199992577545,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14540384709835052,
+        "margin": 0.012745529413223267,
+        "n": 1,
+        "at": 0,
+        "ms": 33.44170001219027,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14595218002796173,
+        "margin": 0.01304490864276886,
+        "n": 1,
+        "at": 0,
+        "ms": 49.14689999714028,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14813023805618286,
+        "margin": 0.013019159436225891,
+        "n": 1,
+        "at": 0,
+        "ms": 47.359600008348934,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14717760682106018,
+        "margin": 0.01222856342792511,
+        "n": 1,
+        "at": 0,
+        "ms": 55.6429999996908,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.1484755277633667,
+        "margin": 0.011240273714065552,
+        "n": 1,
+        "at": 0,
+        "ms": 52.03730000357609,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14679454267024994,
+        "margin": 0.009318366646766663,
+        "n": 1,
+        "at": 0,
+        "ms": 55.33580000337679,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14679186046123505,
+        "margin": 0.010383933782577515,
+        "n": 1,
+        "at": 0,
+        "ms": 55.83310000656638,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14551600813865662,
+        "margin": 0.009275764226913452,
+        "n": 1,
+        "at": 0,
+        "ms": 45.562200000858866,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14662668108940125,
+        "margin": 0.009832248091697693,
+        "n": 1,
+        "at": 0,
+        "ms": 49.93779999495018,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14622563123703003,
+        "margin": 0.008474409580230713,
+        "n": 1,
+        "at": 0,
+        "ms": 49.58489999989979,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14626336097717285,
+        "margin": 0.0076150596141815186,
+        "n": 1,
+        "at": 0,
+        "ms": 60.92569998872932,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.1436534970998764,
+        "margin": 0.005304589867591858,
+        "n": 1,
+        "at": 0,
+        "ms": 61.56820000614971,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14580635726451874,
+        "margin": 0.006291046738624573,
+        "n": 1,
+        "at": 0,
+        "ms": 51.47930000384804,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.14333710074424744,
+        "margin": 0.0048912763595581055,
+        "n": 1,
+        "at": 0,
+        "ms": 55.90449999726843,
+        "margin_pass": false
+      }
+    ],
+    "no_person_annotation_proxy": [
+      {
+        "prediction": "bench press",
+        "cosine": 0.0712088868021965,
+        "margin": 0.015536274760961533,
+        "n": 1,
+        "at": 0,
+        "ms": 74.39870000234805,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.14229589700698853,
+        "margin": 0.02804415673017502,
+        "n": 1,
+        "at": 0,
+        "ms": 54.964399998425506,
+        "margin_pass": true
+      },
+      {
+        "prediction": "applying lipstick",
+        "cosine": 0.06068629026412964,
+        "margin": 0.003938950598239899,
+        "n": 1,
+        "at": 0,
+        "ms": 48.48820000188425,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.15245597064495087,
+        "margin": 0.03196822106838226,
+        "n": 1,
+        "at": 0,
+        "ms": 61.07470000279136,
+        "margin_pass": true
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.1332167387008667,
+        "margin": 0.0034796297550201416,
+        "n": 1,
+        "at": 0,
+        "ms": 55.4785999993328,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.12341795861721039,
+        "margin": 0.009448423981666565,
+        "n": 1,
+        "at": 0,
+        "ms": 58.15569999685977,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.06325312703847885,
+        "margin": 0.0025520771741867065,
+        "n": 1,
+        "at": 0,
+        "ms": 44.36300000816118,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.11007368564605713,
+        "margin": 0.012283384799957275,
+        "n": 1,
+        "at": 0,
+        "ms": 55.52270000043791,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.0555439367890358,
+        "margin": 0.0026213303208351135,
+        "n": 1,
+        "at": 0,
+        "ms": 50.7973000057973,
+        "margin_pass": false
+      },
+      {
+        "prediction": "applying eye makeup",
+        "cosine": 0.04163554310798645,
+        "margin": 0.0031292811036109924,
+        "n": 1,
+        "at": 0,
+        "ms": 52.18549999699462,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.05283986032009125,
+        "margin": 0.0004985779523849487,
+        "n": 1,
+        "at": 0,
+        "ms": 46.18099999788683,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.09501715004444122,
+        "margin": 0.0017210394144058228,
+        "n": 1,
+        "at": 0,
+        "ms": 59.071699986816384,
+        "margin_pass": false
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.029826879501342773,
+        "margin": 0.0037456154823303223,
+        "n": 1,
+        "at": 0,
+        "ms": 58.25170000025537,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.066014863550663,
+        "margin": 0.024275653064250946,
+        "n": 1,
+        "at": 0,
+        "ms": 55.25320000015199,
+        "margin_pass": true
+      },
+      {
+        "prediction": "balance beam gymnastics",
+        "cosine": 0.124549500644207,
+        "margin": 0.012546606361865997,
+        "n": 1,
+        "at": 0,
+        "ms": 69.46299999253824,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.07698601484298706,
+        "margin": 0.02879275009036064,
+        "n": 1,
+        "at": 0,
+        "ms": 57.633100004750304,
+        "margin_pass": true
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.06946040689945221,
+        "margin": 0.004838168621063232,
+        "n": 1,
+        "at": 0,
+        "ms": 56.343000003835186,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.11282257735729218,
+        "margin": 0.00035831332206726074,
+        "n": 1,
+        "at": 0,
+        "ms": 50.15359999379143,
+        "margin_pass": false
+      },
+      {
+        "prediction": "balance beam gymnastics",
+        "cosine": 0.1293850541114807,
+        "margin": 0.004498794674873352,
+        "n": 1,
+        "at": 0,
+        "ms": 49.186300006113015,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.13501310348510742,
+        "margin": 0.00697384774684906,
+        "n": 1,
+        "at": 0,
+        "ms": 40.55779999180231,
+        "margin_pass": false
+      },
+      {
+        "prediction": "dunking a basketball",
+        "cosine": 0.10010924935340881,
+        "margin": 0.0006806552410125732,
+        "n": 1,
+        "at": 0,
+        "ms": 67.22110000555404,
+        "margin_pass": false
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.0737662985920906,
+        "margin": 0.037614330649375916,
+        "n": 1,
+        "at": 0,
+        "ms": 52.25120000250172,
+        "margin_pass": true
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.054966606199741364,
+        "margin": 0.004663348197937012,
+        "n": 1,
+        "at": 0,
+        "ms": 6767.10459998867,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.11782778799533844,
+        "margin": 0.011626116931438446,
+        "n": 1,
+        "at": 0,
+        "ms": 57.44179998873733,
+        "margin_pass": false
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.07525455206632614,
+        "margin": 0.009714595973491669,
+        "n": 1,
+        "at": 0,
+        "ms": 56.88430000736844,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.15805909037590027,
+        "margin": 0.06267189979553223,
+        "n": 1,
+        "at": 0,
+        "ms": 48.41250000754371,
+        "margin_pass": true
+      },
+      {
+        "prediction": "applying lipstick",
+        "cosine": 0.048364512622356415,
+        "margin": 0.011875860393047333,
+        "n": 1,
+        "at": 0,
+        "ms": 59.3012000026647,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.13826854526996613,
+        "margin": 0.006828218698501587,
+        "n": 1,
+        "at": 0,
+        "ms": 71.46669999929145,
+        "margin_pass": false
+      },
+      {
+        "prediction": "marching band",
+        "cosine": 0.14470814168453217,
+        "margin": 0.0026013702154159546,
+        "n": 1,
+        "at": 0,
+        "ms": 79.17769999767188,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.11458306014537811,
+        "margin": 0.0031112730503082275,
+        "n": 1,
+        "at": 0,
+        "ms": 67.73010001052171,
+        "margin_pass": false
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.07450880855321884,
+        "margin": 0.0022506192326545715,
+        "n": 1,
+        "at": 0,
+        "ms": 67.5856999878306,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.03962107375264168,
+        "margin": 0.0030259452760219574,
+        "n": 1,
+        "at": 0,
+        "ms": 54.869600004167296,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.0659286305308342,
+        "margin": 0.0051860511302948,
+        "n": 1,
+        "at": 0,
+        "ms": 55.09969999548048,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.11655381321907043,
+        "margin": 9.998679161071777e-06,
+        "n": 1,
+        "at": 0,
+        "ms": 47.669999999925494,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.07987456023693085,
+        "margin": 0.0035100728273391724,
+        "n": 1,
+        "at": 0,
+        "ms": 53.23079999652691,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.11914905905723572,
+        "margin": 0.005175352096557617,
+        "n": 1,
+        "at": 0,
+        "ms": 46.94559999916237,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.09522722661495209,
+        "margin": 0.0006016567349433899,
+        "n": 1,
+        "at": 0,
+        "ms": 47.486799987382255,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.07372728735208511,
+        "margin": 0.000720098614692688,
+        "n": 1,
+        "at": 0,
+        "ms": 49.21840000315569,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.10063160210847855,
+        "margin": 0.059616073966026306,
+        "n": 1,
+        "at": 0,
+        "ms": 47.75849998986814,
+        "margin_pass": true
+      },
+      {
+        "prediction": "applying eye makeup",
+        "cosine": 0.07027466595172882,
+        "margin": 0.009308621287345886,
+        "n": 1,
+        "at": 0,
+        "ms": 73.71140000759624,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.07581045478582382,
+        "margin": 0.02396632730960846,
+        "n": 1,
+        "at": 0,
+        "ms": 76.69509999686852,
+        "margin_pass": true
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.07157661020755768,
+        "margin": 0.01432320848107338,
+        "n": 1,
+        "at": 0,
+        "ms": 89.01530000730418,
+        "margin_pass": false
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.111154705286026,
+        "margin": 0.0211307555437088,
+        "n": 1,
+        "at": 0,
+        "ms": 123.25720000080764,
+        "margin_pass": true
+      },
+      {
+        "prediction": "balance beam gymnastics",
+        "cosine": 0.1337074488401413,
+        "margin": 0.0023655742406845093,
+        "n": 1,
+        "at": 0,
+        "ms": 68.55039999936707,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.10287810862064362,
+        "margin": 0.013459920883178711,
+        "n": 1,
+        "at": 0,
+        "ms": 79.9057999975048,
+        "margin_pass": false
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.12827177345752716,
+        "margin": 0.01595953106880188,
+        "n": 1,
+        "at": 0,
+        "ms": 55.886799993459135,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.09090599417686462,
+        "margin": 0.0014636069536209106,
+        "n": 1,
+        "at": 0,
+        "ms": 52.419799991184846,
+        "margin_pass": false
+      },
+      {
+        "prediction": "applying lipstick",
+        "cosine": 0.060368869453668594,
+        "margin": 0.015106867998838425,
+        "n": 1,
+        "at": 0,
+        "ms": 56.80439999559894,
+        "margin_pass": false
+      },
+      {
+        "prediction": "playing basketball without a dunk",
+        "cosine": 0.08074921369552612,
+        "margin": 0.0024527907371520996,
+        "n": 1,
+        "at": 0,
+        "ms": 55.94000000564847,
+        "margin_pass": false
+      },
+      {
+        "prediction": "applying lipstick",
+        "cosine": 0.13901695609092712,
+        "margin": 0.025707945227622986,
+        "n": 1,
+        "at": 0,
+        "ms": 50.800299999536946,
+        "margin_pass": true
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.12026296555995941,
+        "margin": 0.026442497968673706,
+        "n": 1,
+        "at": 0,
+        "ms": 51.90970000694506,
+        "margin_pass": true
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.17949341237545013,
+        "margin": 0.06919277459383011,
+        "n": 1,
+        "at": 0,
+        "ms": 56.96049999096431,
+        "margin_pass": true
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.06625106930732727,
+        "margin": 0.04878171533346176,
+        "n": 1,
+        "at": 0,
+        "ms": 60.127799995825626,
+        "margin_pass": true
+      },
+      {
+        "prediction": "applying lipstick",
+        "cosine": 0.03005007654428482,
+        "margin": 0.00702817365527153,
+        "n": 1,
+        "at": 0,
+        "ms": 58.21040000591893,
+        "margin_pass": false
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.08767643570899963,
+        "margin": 0.024289190769195557,
+        "n": 1,
+        "at": 0,
+        "ms": 43.638400005875155,
+        "margin_pass": true
+      },
+      {
+        "prediction": "archery",
+        "cosine": 0.10822264850139618,
+        "margin": 0.021501608192920685,
+        "n": 1,
+        "at": 0,
+        "ms": 46.23820001143031,
+        "margin_pass": true
+      },
+      {
+        "prediction": "applying eye makeup",
+        "cosine": 0.0864284485578537,
+        "margin": 0.0038400664925575256,
+        "n": 1,
+        "at": 0,
+        "ms": 41.86379999737255,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.06692805886268616,
+        "margin": 0.00837739184498787,
+        "n": 1,
+        "at": 0,
+        "ms": 44.44409999996424,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.11058801412582397,
+        "margin": 0.0219334214925766,
+        "n": 1,
+        "at": 0,
+        "ms": 46.40420000941958,
+        "margin_pass": true
+      },
+      {
+        "prediction": "bench press",
+        "cosine": 0.07823634147644043,
+        "margin": 0.019056536257267,
+        "n": 1,
+        "at": 0,
+        "ms": 45.84249999606982,
+        "margin_pass": false
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.12676802277565002,
+        "margin": 0.0023354142904281616,
+        "n": 1,
+        "at": 0,
+        "ms": 50.05439999513328,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.08655714988708496,
+        "margin": 0.02847709134221077,
+        "n": 1,
+        "at": 0,
+        "ms": 49.27619999216404,
+        "margin_pass": true
+      },
+      {
+        "prediction": "pitching a baseball",
+        "cosine": 0.08563468605279922,
+        "margin": 0.010411344468593597,
+        "n": 1,
+        "at": 0,
+        "ms": 39.04060000786558,
+        "margin_pass": false
+      },
+      {
+        "prediction": "baby crawling",
+        "cosine": 0.13387516140937805,
+        "margin": 0.008553177118301392,
+        "n": 1,
+        "at": 0,
+        "ms": 78.43069999944419,
+        "margin_pass": false
+      },
+      {
+        "prediction": "balance beam gymnastics",
+        "cosine": 0.08351145684719086,
+        "margin": 0.0058394670486450195,
+        "n": 1,
+        "at": 0,
+        "ms": 57.88089999987278,
+        "margin_pass": false
+      }
+    ]
+  }
+}

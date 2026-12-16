@@ -1,0 +1,19 @@
+.venv/
+models/
+__pycache__/
+*.log
+data/
+*.jsonl
+!smoke.jsonl
+!smoke-results.jsonl
+sample.png
+
+# Local datasets, models, Android toolchain and signing material
+Video-Preview/
+android/tools/
+android/out/
+android/keys/
+android/assets/
+android/fixtures/
+*.apk
+*.idsig

@@ -1,0 +1,14 @@
+Synthetic DTW correct=16 wrong=0 abstain=0
+0 0 -1 -1 -1 2 3 -1 -1 -1 
+Gain/noise variants correct=48 wrong=0 abstain=0
+
+15 2 0.5650746
+59 1 0.54420304
+15 0 0.46441215
+checks passed 1239
+88 classes x 9 narration checks passed
+speed 1.0 correct 45 wrong 0 rejected 0
+speed 0.9 correct 40 wrong 0 rejected 5
+speed 1.1 correct 45 wrong 0 rejected 0
+echo triggers 0
+0 0 -1 -1 -1 2 3 -1 0 -1 

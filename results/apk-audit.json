@@ -1,0 +1,15 @@
+{
+  "checked_pcm_clips": 172,
+  "aligned_libraries": [
+    "lib/arm64-v8a/libonnxruntime.so",
+    "lib/arm64-v8a/libonnxruntime4j_jni.so"
+  ],
+  "sha256": "128ac2db8964b2fd0bb35fc17f42aa1420662340f037967020973298800d7634",
+  "apk_bytes": 35091228,
+  "permissions": [
+    "android.permission.CAMERA",
+    "android.permission.RECORD_AUDIO"
+  ],
+  "mp4_count": 405,
+  "decoded_frames": 58754
+}

@@ -1,0 +1,68 @@
+{
+  "reliability": {
+    "one": {
+      "ece10": 0.16189117391904195,
+      "multiclass_brier": 0.9397173899239907,
+      "nll": 2.5435128358849766
+    },
+    "two": {
+      "ece10": 0.16430593411127725,
+      "multiclass_brier": 0.9273692932788892,
+      "nll": 2.5249802614796732
+    },
+    "four": {
+      "ece10": 0.10478336711724599,
+      "multiclass_brier": 0.8668190792916113,
+      "nll": 2.2930615235051786
+    },
+    "reverse_options": {
+      "ece10": 0.4235835957527161,
+      "multiclass_brier": 1.0701258952158972,
+      "nll": 3.086350286753722
+    }
+  },
+  "stability": {
+    "0": {
+      "answered": 1,
+      "correct": 1,
+      "wrong": 0,
+      "abstained": 74,
+      "coverage": 0.013333333333333334,
+      "selective_accuracy": 1.0
+    },
+    "0.5": {
+      "answered": 0,
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 75,
+      "coverage": 0.0,
+      "selective_accuracy": null
+    },
+    "0.8": {
+      "answered": 0,
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 75,
+      "coverage": 0.0,
+      "selective_accuracy": null
+    },
+    "0.9": {
+      "answered": 0,
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 75,
+      "coverage": 0.0,
+      "selective_accuracy": null
+    }
+  },
+  "comparison": {
+    "expected_correct_random_retry_at_rate": {
+      "0": 0.16,
+      "0.1": 0.16933333333333336,
+      "0.25": 0.18333333333333335,
+      "0.5": 0.20666666666666667,
+      "1.0": 0.25333333333333335
+    },
+    "oracle_best_of_one_and_four": 0.29333333333333333
+  }
+}

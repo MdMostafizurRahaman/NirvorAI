@@ -1,0 +1,26 @@
+You have used fast image processor with LANCZOS resample which not yet supported for torch.Tensor. BICUBIC resample will be used as an alternative. Please fall back to image processor if you want full consistency with the original model.
+{
+  "prediction": "yes",
+  "score": 0.8389111161231995,
+  "option_mass": 0.9995823502540588,
+  "probabilities": [
+    0.8389111161231995,
+    0.16108889877796173
+  ],
+  "frames": [
+    0,
+    17,
+    33,
+    50
+  ],
+  "tokens": 64,
+  "preprocess_ms": 18.219,
+  "ms": 4321.02,
+  "choices": [
+    "yes",
+    "no"
+  ],
+  "decode_ms": 39,
+  "load_ms": 6408,
+  "warning": "Forced choice, uncalibrated. No guarantee of correctness."
+}

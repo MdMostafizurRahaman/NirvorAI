@@ -1,0 +1,337 @@
+{
+  "dev_n": 30,
+  "test_groups": 30,
+  "peak_mib": 1879.67578125,
+  "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+  "one": {
+    "n": 75,
+    "correct": 12,
+    "accuracy": 0.16,
+    "ci95": [
+      0.05,
+      0.2973
+    ],
+    "macro_recall": 0.11666666666666667,
+    "p50_ms": 1014.818,
+    "p95_ms": 1472.3927999999999,
+    "mean_ms": 1048.41672,
+    "within_500ms_and_correct": 0.0,
+    "predictions": {
+      "playing basketball without a dunk": 74,
+      "applying eye makeup": 1
+    },
+    "per_class": {
+      "applying eye makeup": {
+        "total": 6,
+        "correct": 1
+      },
+      "applying lipstick": {
+        "total": 4,
+        "correct": 0
+      },
+      "archery": {
+        "total": 7,
+        "correct": 0
+      },
+      "baby crawling": {
+        "total": 9,
+        "correct": 0
+      },
+      "balance beam gymnastics": {
+        "total": 4,
+        "correct": 0
+      },
+      "marching band": {
+        "total": 9,
+        "correct": 0
+      },
+      "pitching a baseball": {
+        "total": 10,
+        "correct": 0
+      },
+      "playing basketball without a dunk": {
+        "total": 11,
+        "correct": 11
+      },
+      "dunking a basketball": {
+        "total": 6,
+        "correct": 0
+      },
+      "bench press": {
+        "total": 9,
+        "correct": 0
+      }
+    },
+    "mean_option_mass": 0.9960907451311747,
+    "wrong_score_over_90": 0
+  },
+  "two": {
+    "n": 75,
+    "correct": 12,
+    "accuracy": 0.16,
+    "ci95": [
+      0.05,
+      0.2973
+    ],
+    "macro_recall": 0.11666666666666667,
+    "p50_ms": 1507.624,
+    "p95_ms": 1896.3908999999999,
+    "mean_ms": 1494.5820933333334,
+    "within_500ms_and_correct": 0.0,
+    "predictions": {
+      "playing basketball without a dunk": 74,
+      "applying eye makeup": 1
+    },
+    "per_class": {
+      "applying eye makeup": {
+        "total": 6,
+        "correct": 1
+      },
+      "applying lipstick": {
+        "total": 4,
+        "correct": 0
+      },
+      "archery": {
+        "total": 7,
+        "correct": 0
+      },
+      "baby crawling": {
+        "total": 9,
+        "correct": 0
+      },
+      "balance beam gymnastics": {
+        "total": 4,
+        "correct": 0
+      },
+      "marching band": {
+        "total": 9,
+        "correct": 0
+      },
+      "pitching a baseball": {
+        "total": 10,
+        "correct": 0
+      },
+      "playing basketball without a dunk": {
+        "total": 11,
+        "correct": 11
+      },
+      "dunking a basketball": {
+        "total": 6,
+        "correct": 0
+      },
+      "bench press": {
+        "total": 9,
+        "correct": 0
+      }
+    },
+    "mean_option_mass": 0.995735403696696,
+    "wrong_score_over_90": 0
+  },
+  "four": {
+    "n": 75,
+    "correct": 19,
+    "accuracy": 0.25333333333333335,
+    "ci95": [
+      0.1299,
+      0.3944
+    ],
+    "macro_recall": 0.24217171717171718,
+    "p50_ms": 2373.449,
+    "p95_ms": 3272.797599999998,
+    "mean_ms": 2385.2370933333336,
+    "within_500ms_and_correct": 0.0,
+    "predictions": {
+      "playing basketball without a dunk": 46,
+      "pitching a baseball": 5,
+      "balance beam gymnastics": 17,
+      "archery": 4,
+      "applying eye makeup": 2,
+      "baby crawling": 1
+    },
+    "per_class": {
+      "applying eye makeup": {
+        "total": 6,
+        "correct": 2
+      },
+      "applying lipstick": {
+        "total": 4,
+        "correct": 0
+      },
+      "archery": {
+        "total": 7,
+        "correct": 0
+      },
+      "baby crawling": {
+        "total": 9,
+        "correct": 1
+      },
+      "balance beam gymnastics": {
+        "total": 4,
+        "correct": 3
+      },
+      "marching band": {
+        "total": 9,
+        "correct": 0
+      },
+      "pitching a baseball": {
+        "total": 10,
+        "correct": 5
+      },
+      "playing basketball without a dunk": {
+        "total": 11,
+        "correct": 8
+      },
+      "dunking a basketball": {
+        "total": 6,
+        "correct": 0
+      },
+      "bench press": {
+        "total": 9,
+        "correct": 0
+      }
+    },
+    "mean_option_mass": 0.997726267973582,
+    "wrong_score_over_90": 0
+  },
+  "reverse_options": {
+    "n": 75,
+    "correct": 7,
+    "accuracy": 0.09333333333333334,
+    "ci95": [
+      0.0,
+      0.2134
+    ],
+    "macro_recall": 0.11111111111111112,
+    "p50_ms": 2379.136,
+    "p95_ms": 2981.4668,
+    "mean_ms": 2337.5165733333333,
+    "within_500ms_and_correct": 0.0,
+    "predictions": {
+      "dunking a basketball": 73,
+      "baby crawling": 1,
+      "bench press": 1
+    },
+    "per_class": {
+      "applying eye makeup": {
+        "total": 6,
+        "correct": 0
+      },
+      "applying lipstick": {
+        "total": 4,
+        "correct": 0
+      },
+      "archery": {
+        "total": 7,
+        "correct": 0
+      },
+      "baby crawling": {
+        "total": 9,
+        "correct": 1
+      },
+      "balance beam gymnastics": {
+        "total": 4,
+        "correct": 0
+      },
+      "marching band": {
+        "total": 9,
+        "correct": 0
+      },
+      "pitching a baseball": {
+        "total": 10,
+        "correct": 0
+      },
+      "playing basketball without a dunk": {
+        "total": 11,
+        "correct": 0
+      },
+      "dunking a basketball": {
+        "total": 6,
+        "correct": 6
+      },
+      "bench press": {
+        "total": 9,
+        "correct": 0
+      }
+    },
+    "mean_option_mass": 0.9993835075696309,
+    "wrong_score_over_90": 2
+  },
+  "order_check": {
+    "agree": 1,
+    "total": 75,
+    "correct_when_agreed": 1
+  },
+  "four_minus_one": {
+    "fixes": 10,
+    "regressions": 3,
+    "ci95": [
+      -0.0137,
+      0.2162
+    ]
+  },
+  "adaptive_replay": {
+    "cut": 0.29,
+    "retries": 16,
+    "n": 75,
+    "correct": 18,
+    "accuracy": 0.24,
+    "ci95": [
+      0.1066,
+      0.3919
+    ],
+    "macro_recall": 0.19166666666666668,
+    "p50_ms": 1083.419,
+    "p95_ms": 3558.520299999999,
+    "mean_ms": 1530.9922933333335,
+    "within_500ms_and_correct": 0.0,
+    "predictions": {
+      "playing basketball without a dunk": 64,
+      "pitching a baseball": 5,
+      "balance beam gymnastics": 4,
+      "archery": 1,
+      "applying eye makeup": 1
+    },
+    "per_class": {
+      "applying eye makeup": {
+        "total": 6,
+        "correct": 1
+      },
+      "applying lipstick": {
+        "total": 4,
+        "correct": 0
+      },
+      "archery": {
+        "total": 7,
+        "correct": 0
+      },
+      "baby crawling": {
+        "total": 9,
+        "correct": 0
+      },
+      "balance beam gymnastics": {
+        "total": 4,
+        "correct": 1
+      },
+      "marching band": {
+        "total": 9,
+        "correct": 0
+      },
+      "pitching a baseball": {
+        "total": 10,
+        "correct": 5
+      },
+      "playing basketball without a dunk": {
+        "total": 11,
+        "correct": 11
+      },
+      "dunking a basketball": {
+        "total": 6,
+        "correct": 0
+      },
+      "bench press": {
+        "total": 9,
+        "correct": 0
+      }
+    }
+  }
+}

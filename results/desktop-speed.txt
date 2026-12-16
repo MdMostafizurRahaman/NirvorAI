@@ -1,0 +1,3 @@
+adaptive=0 p50_ms=68.6449 p95_ms=82.6244
+adaptive=1 p50_ms=62.1137 p95_ms=76.2228
+skips=42/100 place disagreements=0

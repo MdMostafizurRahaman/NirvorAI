@@ -1,0 +1,12 @@
+NirvorAI | Offline video test | পরীক্ষামূলক, ভুল হতে পারে।
+নমুনা চালাতে Enter চাপুন অথবা স্থানীয় ভিডিও ফাইলের path দিন।
+Video > Question: Which activity is shown in this video? Choose the best match.
+Frames: [0, 112, 223, 335]
+MobileCLIP | limited to ten actions | raw guess: marching band
+You have used fast image processor with LANCZOS resample which not yet supported for torch.Tensor. BICUBIC resample will be used as an alternative. Please fall back to image processor if you want full consistency with the original model.
+SmolVLM2 [256/500], Enter = 500 (slow, 512 px) > Loading offline model...
+অপশনের ক্রম পাল্টালে উত্তর বদলেছে। নিশ্চিত নই।
+Raw guess: bench press | uncalibrated score 0.474 | 10850.336 ms
+Raw guess: marching band | uncalibrated score 0.987 | 8610.173 ms
+শুধু চারটি ফ্রেম দেখা হয়েছে। দুটি অনুমানই ভুল হতে পারে।
+Press any key to continue . . . 

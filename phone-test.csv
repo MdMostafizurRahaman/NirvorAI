@@ -1,0 +1,10 @@
+device,android_version,mode,condition,expected,trials,correct,wrong,abstained,p50_ms,p95_ms,notes
+,,touch,indoors,chair left,,,,,,,
+,,touch,indoors,bottle right,,,,,,,
+,,voice,quiet,objects,,,,,,,
+,,voice,quiet,place,,,,,,,
+,,voice,quiet,repeat,,,,,,,
+,,voice,quiet,stop,,,,,,,
+,,voice,fan noise,objects,,,,,,,
+,,camera,cold start,frame time,,,,,,,
+,,camera,after 10 minutes,frame time,,,,,,,

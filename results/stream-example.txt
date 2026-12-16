@@ -1,0 +1,2 @@
+You have used fast image processor with LANCZOS resample which not yet supported for torch.Tensor. BICUBIC resample will be used as an alternative. Please fall back to image processor if you want full consistency with the original model.
+{"frames": 336, "submitted": 7, "late": 7, "scene_changed": 0, "uncertain": 0, "candidate": 0, "elapsed_s": 13.437, "foreground_p95_ms": 31.0}

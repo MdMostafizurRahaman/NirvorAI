@@ -1,0 +1,45 @@
+{
+  "n": 75,
+  "raw_correct": 67,
+  "answered": 54,
+  "abstained": 21,
+  "correct": 54,
+  "wrong": 0,
+  "coverage": 0.72,
+  "selective_accuracy": 1.0,
+  "wrong_answers": [],
+  "raw_confusion": {
+    "applying eye makeup": {
+      "applying lipstick": 1,
+      "applying eye makeup": 5
+    },
+    "applying lipstick": {
+      "applying lipstick": 4
+    },
+    "archery": {
+      "archery": 7
+    },
+    "baby crawling": {
+      "baby crawling": 9
+    },
+    "balance beam gymnastics": {
+      "balance beam gymnastics": 4
+    },
+    "marching band": {
+      "marching band": 9
+    },
+    "pitching a baseball": {
+      "pitching a baseball": 10
+    },
+    "playing basketball without a dunk": {
+      "dunking a basketball": 1,
+      "playing basketball without a dunk": 10
+    },
+    "dunking a basketball": {
+      "playing basketball without a dunk": 6
+    },
+    "bench press": {
+      "bench press": 9
+    }
+  }
+}
